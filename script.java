@@ -3,7 +3,7 @@
 console.log("Welcome to Anish Portfolio!");
 
 // Typing animation
-const text = "Java Developer";
+const text = "java script developer";
 let index = 0;
 
 function typeEffect() {
